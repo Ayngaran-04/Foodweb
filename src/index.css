@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    border-color: #1f2933;
+  }
+  body {
+    background-color: #0b0f12;
+    color: #f4f4f5;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom Tactical Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0f12;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* Leaflet Map Dark Mode Customization */
+.leaflet-container {
+  background: #0e141a !important;
+  font-family: inherit;
+}
+.leaflet-tile {
+  filter: brightness(0.7) invert(1) contrast(3) hue-rotate(200deg) saturate(0.3) brightness(0.7);
+}
+.leaflet-bar a {
+  background-color: #18222d !important;
+  border-color: #273646 !important;
+  color: #e2e8f0 !important;
+}
+.leaflet-popup-content-wrapper {
+  background: #131a20 !important;
+  color: #f1f5f9 !important;
+  border: 1px solid #2d3f50;
+  border-radius: 8px !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.7) !important;
+}
+.leaflet-popup-tip {
+  background: #131a20 !important;
+  border: 1px solid #2d3f50;
+}
+
+/* Scroll Fade Up Keyframe & Helpers */
+@keyframes fadeUpAnim {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUpAnim 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
